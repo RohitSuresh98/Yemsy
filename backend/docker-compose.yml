@@ -1,0 +1,14 @@
+# docker-compose will orchestrate local development of multiple backend services.
+# Add service definitions here (one service per folder under backend/).
+# Example service name: auth-service, image build context: ./auth-service
+
+version: '3.8'
+services:
+  # auth-service:
+  #   build: ./auth-service
+  #   ports:
+  #     - "4000:4000"
+  #   env_file:
+  #     - ./auth-service/.env
+
+# Add networks, volumes, and other infra (databases, message brokers) as needed.
